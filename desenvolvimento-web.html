@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desenvolvimento Web - F&S TECH</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Reutilizando os estilos da página anterior para manter o padrão */
+        .service-detail-container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .hero-service {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #f0f4f8; /* Um tom de azul levemente diferente para variar */
+            border-radius: 15px;
+            margin-bottom: 40px;
+        }
+
+        .hero-service i {
+            font-size: 4rem;
+            color: #001f3f;
+            margin-bottom: 20px;
+        }
+
+        .hero-service h1 {
+            color: #001f3f;
+            font-size: 2.5rem;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .feature-item {
+            background: #fff;
+            padding: 20px;
+            border-top: 5px solid #001f3f; /* Borda no topo para diferenciar da página de manutenção */
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-radius: 5px;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin-top: 50px;
+            padding: 40px;
+            background: #001f3f;
+            color: white;
+            border-radius: 15px;
+        }
+
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+      <nav class="navbar">
+        <div class="logo">
+            <img src="img/logo.jpeg" alt="Logo MinhaLojaPro" class="logo-img">
+            <span></span>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="catalogo.html">Produtos</a></li>
+            <li><a href="contato.html" class="btn-contato">Fale Conosco</a></li>
+        </ul>
+    </nav>
+
+
+    <div class="service-detail-container">
+        
+        <section class="hero-service">
+            <i class="fas fa-code"></i>
+            <h1>Desenvolvimento Web</h1>
+            <p>Sua empresa aberta 24h por dia para o mundo todo. Criamos sites modernos, rápidos e otimizados.</p>
+        </section>
+
+        <section class="content">
+            <h2>Transforme sua presença digital</h2>
+            <p>Ter um site não é mais um luxo, é uma necessidade. Na F&S TEC, desenvolvemos soluções sob medida que se adaptam a qualquer tela (celular, tablet ou PC), focando sempre na experiência do seu usuário.</p>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3><i class="fas fa-mobile-alt"></i> Sites Responsivos</h3>
+                    <p>Seu site terá uma aparência impecável tanto em computadores quanto em smartphones.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-search"></i> Otimização SEO</h3>
+                    <p>Configuramos o seu site para que ele seja facilmente encontrado em motores de busca como o Google.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-bolt"></i> Velocidade</h3>
+                    <p>Páginas leves que carregam instantaneamente, evitando que o seu cliente desista da navegação.</p>
+                </div>
+                <div class="feature-item">
+                    <h3><i class="fas fa-shield-alt"></i> Segurança SSL</h3>
+                    <p>Implementação de certificados de segurança para proteger os dados dos seus visitantes.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <h2>Vamos tirar o seu projeto do papel?</h2>
+            <p>Solicite um orçamento gratuito para o seu novo site ou sistema web.</p>
+            <a href="https://wa.me/5511981530914" class="btn-whatsapp">
+                <i class="fab fa-whatsapp"></i> Iniciar Orçamento Web
+            </a>
+        </section>
+
+       <p style="text-align: center; margin-top: 30px;">
+            <a href="servicos.html" style="text-decoration: none; color: #001f3f; font-weight: bold;">← Voltar para todos os Serviços</a>
+        </p>
+
+    </div>
+
+   <footer id="contato"
+    style="background: #000033 !important; color: white !important; padding: 40px 5%; text-align: center; margin-top: 50px; clear: both;">
+
+    <div style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; flex-wrap: wrap; text-align: left; max-width: 1100px; margin: 0 auto;">
+
+        <div style="min-width: 120px;">
+            <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Menu</h3>
+            <nav style="background: transparent !important; box-shadow: none !important;">
+                <ul style="list-style: none !important; padding: 0 !important; margin: 0 !important; display: flex !important; flex-direction: column !important; gap: 12px !important;">
+                    <li><a href="index.html" class="footer-link" style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Início</a></li>
+                    <li><a href="servicos.html" class="footer-link" style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Serviços</a></li>
+                    <li><a href="catalogo.html" class="footer-link" style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Produtos</a></li>
+                    <li><a href="contato.html" class="footer-link" style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Fale Conosco</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div style="min-width: 200px;">
+            <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Fale Conosco</h3>
+            <p style="margin-bottom: 20px; font-size: 0.9rem; opacity: 0.9;"><i class="fas fa-envelope"></i> fstecservicos@gmail.com</p>
+
+            <div style="display: flex; gap: 25px; margin-top: 10px;">
+                <a href="https://www.instagram.com/fstecservicos" class="social-icon" style="color: white; font-size: 1.8rem; text-decoration: none;">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://wa.me/5511981530914" target="_blank" class="social-icon" style="color: white; font-size: 1.8rem; text-decoration: none;">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+        <div style="min-width: 250px;">
+            <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Formas de Pagamento</h3>
+            <div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center;">
+
+                <div style="text-align: center; width: 60px;">
+                    <svg width="24" height="24" viewBox="0 0 512 512" fill="#32bcad" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M165.4 397.5c11.3 11.3 29.7 11.3 41 0l79.8-79.8c5.4-5.4 14.1-5.4 19.5 0l79.8 79.8c11.3 11.3 29.7 11.3 41 0l41-41c11.3-11.3 11.3-29.7 0-41L387.7 235.7c-5.4-5.4-5.4-14.1 0-19.5l79.8-79.8c11.3-11.3 11.3-29.7 0-41l-41-41c-11.3-11.3-29.7-11.3-41 0L305.7 134.2c-5.4 5.4-14.1 5.4-19.5 0L206.4 54.4c-11.3-11.3-29.7-11.3-41 0l-41 41c-11.3 11.3-11.3 29.7 0 41l79.8 79.8c5.4 5.4 5.4 14.1 0 19.5L124.4 315.5c-11.3 11.3-11.3 29.7 0 41l41 41zM256 182.2c16.5 0 30 13.5 30 30s-13.5 30-30 30-30-13.5-30-30 13.5-30 30-30z" />
+                    </svg>
+                    <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8; color: white;">PIX</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <i class="fas fa-credit-card" style="font-size: 1.5rem; color: #ffbc00;"></i>
+                    <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8;">Crédito</p>
+                </div>
+
+                <div style="text-align: center;">
+                    <i class="fas fa-money-check" style="font-size: 1.5rem; color: #00d1b2;"></i>
+                    <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8;">Débito</p>
+                </div>
+
+            </div>
+            <p style="font-size: 0.8rem; margin-top: 15px; opacity: 0.7;">Parcelamento sob consulta.</p>
+        </div>
+
+    </div>
+
+    <div style="margin-top: 50px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+        <p style="font-size: 0.75rem; opacity: 0.5;">&copy; 2026 F&S TEC - Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

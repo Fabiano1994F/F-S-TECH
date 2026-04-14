@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato F&S TECH</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="img/logo.jpeg" alt="Logo F&S TEC" class="logo-img">
+            <span></span>
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="catalogo.html">Produtos</a></li>
+            <li><a href="contato.html" class="btn-contato">Fale Conosco</a></li>
+        </ul>
+    </nav>
+
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2>Fale Conosco</h2>
+            <p>Dúvidas, orçamentos ou suporte técnico? Escolha o melhor canal para você.</p>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h3>WhatsApp</h3>
+                            <p>(11) 98153-0914</p>
+                        </div>
+                    </div>
+                   
+                     <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>E-mail</h3>
+                            <p>fstecsolucoes@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Localização</h3>
+                            <p>R. Praia da Luz, 58 - Jardim Alto Alegre, São Paulo - SP - CEP: 03917-140</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="form-contato" class="contact-form">
+                    <input type="text" name="nome" placeholder="Seu Nome" required>
+                    <input type="email" name="email" placeholder="Seu E-mail" required>
+                    <select name="assunto">
+                        <option value="duvida">Dúvida sobre Produto</option>
+                        <option value="manutencao">Orçamento para Manutenção</option>
+                        <option value="montagem">Orçamento para Montagem de Computadores</option>
+                        <option value="site">Desenvolvimento Web</option>
+                        <option value="suporte">Impressões e/ou Cópias</option>
+                        <option value="consultoria">Consultoria</option>
+                        <option value="outro">Outros</option>
+                    </select>
+                    <textarea name="mensagem" placeholder="Como posso te ajudar?" rows="5" required></textarea>
+
+                    <button type="submit" class="btn-enviar"
+                        onmouseover="this.style.backgroundColor='#128C7E'; this.style.transform='scale(1.05)';"
+                        onmouseout="this.style.backgroundColor='#25D366'; this.style.transform='scale(1)';" style="
+            background-color: #25D366; 
+            color: white; 
+            padding: 12px 25px; 
+            border: none; 
+            border-radius: 5px; 
+            font-weight: 600; 
+            cursor: pointer; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: 10px; 
+            transition: all 0.3s ease; 
+            width: 100%; 
+            font-size: 1rem;
+        ">
+                        <i class="fab fa-whatsapp" style="font-size: 1.2rem;"></i>
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+     <section class="mapa-section">
+                    <div class="container">
+                        <h3>Nossa Localização</h3>
+                        <div class="mapa-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.3344648784716!2d-46.4716492!3d-23.6281898!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce6992d95015b7%3A0xc9f94506c134181a!2sR.%20Praia%20da%20Luz%2C%2058%20-%20Jardim%20Alto%20Alegre%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2003917-140!5e0!3m2!1spt-BR!2sbr!4v1712073600000!5m2!1spt-BR!2sbr"
+                                width="100%" height="450" style="border:0; border-radius: 15px;" allowfullscreen=""
+                                loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </section>
+
+    <footer id="contato"
+        style="background: #000033 !important; color: white !important; padding: 40px 5%; text-align: center; margin-top: 50px; clear: both;">
+
+        <div
+            style="display: flex; justify-content: center; align-items: flex-start; gap: 80px; flex-wrap: wrap; text-align: left; max-width: 1100px; margin: 0 auto;">
+
+            <div style="min-width: 120px;">
+                <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Menu</h3>
+                <nav style="background: transparent !important; box-shadow: none !important;">
+                    <ul
+                        style="list-style: none !important; padding: 0 !important; margin: 0 !important; display: flex !important; flex-direction: column !important; gap: 12px !important;">
+                        <li><a href="index.html" class="footer-link"
+                                style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Início</a>
+                        </li>
+                        <li><a href="servicos.html" class="footer-link"
+                                style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Serviços</a>
+                        </li>
+                        <li><a href="catalogo.html" class="footer-link"
+                                style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Produtos</a>
+                        </li>
+                        <li><a href="contato.html" class="footer-link"
+                                style="color: white; text-decoration: none; font-size: 0.9rem; opacity: 0.8;">Fale
+                                Conosco</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div style="min-width: 200px;">
+                <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Fale Conosco</h3>
+                <p style="margin-bottom: 20px; font-size: 0.9rem; opacity: 0.9;"><i class="fas fa-envelope"></i>
+                    fstecservicos@gmail.com</p>
+
+                <div style="display: flex; gap: 25px; margin-top: 10px;">
+                    <a href="https://www.instagram.com/fstecservicos" class="social-icon"
+                        style="color: white; font-size: 1.8rem; text-decoration: none;">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/5511981530914" target="_blank" class="social-icon"
+                        style="color: white; font-size: 1.8rem; text-decoration: none;">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div style="min-width: 250px;">
+                <h3 style="margin-bottom: 15px; font-size: 1.1rem; color: white !important;">Formas de Pagamento</h3>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center;">
+
+                    <div style="text-align: center; width: 60px;">
+                        <svg width="24" height="24" viewBox="0 0 512 512" fill="#32bcad"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M165.4 397.5c11.3 11.3 29.7 11.3 41 0l79.8-79.8c5.4-5.4 14.1-5.4 19.5 0l79.8 79.8c11.3 11.3 29.7 11.3 41 0l41-41c11.3-11.3 11.3-29.7 0-41L387.7 235.7c-5.4-5.4-5.4-14.1 0-19.5l79.8-79.8c11.3-11.3 11.3-29.7 0-41l-41-41c-11.3-11.3-29.7-11.3-41 0L305.7 134.2c-5.4 5.4-14.1 5.4-19.5 0L206.4 54.4c-11.3-11.3-29.7-11.3-41 0l-41 41c-11.3 11.3-11.3 29.7 0 41l79.8 79.8c5.4 5.4 5.4 14.1 0 19.5L124.4 315.5c-11.3 11.3-11.3 29.7 0 41l41 41zM256 182.2c16.5 0 30 13.5 30 30s-13.5 30-30 30-30-13.5-30-30 13.5-30 30-30z" />
+                        </svg>
+                        <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8; color: white;">PIX</p>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <i class="fas fa-credit-card" style="font-size: 1.5rem; color: #ffbc00;"></i>
+                        <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8;">Crédito</p>
+                    </div>
+
+                    <div style="text-align: center;">
+                        <i class="fas fa-money-check" style="font-size: 1.5rem; color: #00d1b2;"></i>
+                        <p style="font-size: 0.7rem; margin-top: 5px; opacity: 0.8;">Débito</p>
+                    </div>
+
+                </div>
+                <p style="font-size: 0.8rem; margin-top: 15px; opacity: 0.7;">Parcelamento sob consulta.</p>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 50px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
+            <p style="font-size: 0.75rem; opacity: 0.5;">&copy; 2026 F&S TEC - Todos os direitos reservados.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
